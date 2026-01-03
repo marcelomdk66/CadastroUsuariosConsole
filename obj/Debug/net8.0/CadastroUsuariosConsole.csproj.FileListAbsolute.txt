@@ -1,0 +1,14 @@
+C:\Users\Administrator\Desktop\CadastroUsuariosConsole\bin\Debug\net8.0\CadastroUsuariosConsole.exe
+C:\Users\Administrator\Desktop\CadastroUsuariosConsole\bin\Debug\net8.0\CadastroUsuariosConsole.deps.json
+C:\Users\Administrator\Desktop\CadastroUsuariosConsole\bin\Debug\net8.0\CadastroUsuariosConsole.runtimeconfig.json
+C:\Users\Administrator\Desktop\CadastroUsuariosConsole\bin\Debug\net8.0\CadastroUsuariosConsole.dll
+C:\Users\Administrator\Desktop\CadastroUsuariosConsole\bin\Debug\net8.0\CadastroUsuariosConsole.pdb
+C:\Users\Administrator\Desktop\CadastroUsuariosConsole\obj\Debug\net8.0\CadastroUsuariosConsole.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Desktop\CadastroUsuariosConsole\obj\Debug\net8.0\CadastroUsuariosConsole.AssemblyInfoInputs.cache
+C:\Users\Administrator\Desktop\CadastroUsuariosConsole\obj\Debug\net8.0\CadastroUsuariosConsole.AssemblyInfo.cs
+C:\Users\Administrator\Desktop\CadastroUsuariosConsole\obj\Debug\net8.0\CadastroUsuariosConsole.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\CadastroUsuariosConsole\obj\Debug\net8.0\CadastroUsuariosConsole.dll
+C:\Users\Administrator\Desktop\CadastroUsuariosConsole\obj\Debug\net8.0\refint\CadastroUsuariosConsole.dll
+C:\Users\Administrator\Desktop\CadastroUsuariosConsole\obj\Debug\net8.0\CadastroUsuariosConsole.pdb
+C:\Users\Administrator\Desktop\CadastroUsuariosConsole\obj\Debug\net8.0\CadastroUsuariosConsole.genruntimeconfig.cache
+C:\Users\Administrator\Desktop\CadastroUsuariosConsole\obj\Debug\net8.0\ref\CadastroUsuariosConsole.dll
